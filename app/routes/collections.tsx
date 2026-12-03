@@ -9,7 +9,7 @@ export default function Collections(){
 
             </div>  
 
-            <div className="flex items-center mt-33  gap-x-10 gap-y-10 flex-col lg:flex-row justify-center w-full">
+            <div className="flex items-center mt-33  gap-x-2 gap-y-10 flex-col lg:flex-row justify-center w-full">
                 <div className="border border-[#BDE3EE] shadow-2xl shadow-[#BDE3EE]  flex flex-col w-fit h-fit p-3 rounded-2xl ">
                     <div>
                         <img src="/Colorful Layered Fabric Stack.png" alt="Yemac-fabrics" className="w-72 object-contain object-center"/>
@@ -44,6 +44,19 @@ export default function Collections(){
                              <p className="text-[#001DA0]/50    text-xl w-72">Complete your look with carefully selected accessories that add the perfect finishing touch to your outfit.</p>
 
                              <button className="milonga-regular bg-[#001DA0] p-3 text-white rounded-xl mt-6 mb-5">Explore Accessories →</button>
+                        </div>
+                </div>
+
+                <div className="border border-[#BDE3EE] shadow-2xl shadow-[#BDE3EE] flex flex-col w-fit h-fit p-3 rounded-2xl ">
+                    <div>
+                        <img src="/aso ebi1.webp" alt="Ready To Wear Collections in Yemac-Fabric Store" className="w-72 h-62  object-contain object-center rounded-2xl"/>
+                        </div>
+                        <div>
+                             <p className="text-2xl lg:text-4xl mb-5 mt-4 milonga-regular text-[#001DA0]">Aso Ebi Fabrics</p> 
+
+                             <p className="text-[#001DA0]/50    text-xl w-72">Celebrate Unity and Style with Our Premium Aso Ebi Fabrics</p>
+
+                             <button className="milonga-regular bg-[#001DA0] p-3 text-white rounded-xl mt-6 mb-5">Explore Aso Ebi Fabrics →</button>
                         </div>
                 </div>
             </div>

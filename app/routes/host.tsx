@@ -3,11 +3,13 @@ import { Welcome } from "../welcome/welcome";
 import Nav from "./Nav";
 import Hero from "./hero";
 import Collections from "./collections";
-import Featured from "./featured-products";
+import Featured from "./popular";
+import Popular from "./popular";
+import Lace from "./lace";
 
-export function meta({}: Route.MetaArgs) {
+// export function meta({}: Route.MetaArgs) {
  
-}
+// }
 
 export default function Home() {
   return(
@@ -15,7 +17,8 @@ export default function Home() {
     <Nav/>
     <Hero/>
     <Collections/>
-    <Featured/>
+    <Popular/>
+    <Lace/>
   <Welcome />
 </main>
   )
