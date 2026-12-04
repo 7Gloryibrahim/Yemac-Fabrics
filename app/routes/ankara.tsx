@@ -5,8 +5,11 @@ export default function Ankara(){
     {
         id:"1",
         image:"/Ankara1.webp",
+        alt:"Record",
         title:"Ankara",
-        description:"Floral Design"
+        description:"Floral Design",
+        price:" ₦22,000 ",
+         details:"Details →",
 
     }
  ]

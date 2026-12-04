@@ -79,7 +79,7 @@ export default function Lace(){
                 <p className="text-red-700">{item.title}</p>
                 <p className="text-[#3875FD] font-bold">{item.description}</p>
                 
-                 <div className="flex flex-row gap-x-4 items-center">
+                 <div className="flex flex-row gap-x-3 items-center">
                 <p className="bg-green-500/20 text-green-700 w-fit p-3 items-center rounded-2xl mt-3 font-bold">#{item.price}</p>
                 <p className="text-[#D28F31]">{item.details}</p>
                 </div>
