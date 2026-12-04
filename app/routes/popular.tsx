@@ -141,6 +141,12 @@ export default function Popular() {
         onSwiper={setSwiperRef}
         
         slidesPerView={3}
+         breakpoints={{
+          320:{
+             slidesPerView: 2,
+      spaceBetween: 30,
+          }
+         }}
         centeredSlides={true}
         spaceBetween={30}
         autoplay={{
@@ -176,7 +182,7 @@ export default function Popular() {
                  <div className='flex items-center gap-6 mt-4'>
                   <p className='text-[#001DA0] milonga-regular'>#{slide.price}</p>
                 
-                  <div className='bg-[#001DA0] text-white w-fit p-2 rounded-2xl milonga-regular'>
+                  <div className='bg-[#001DA0] text-white w-fit p-2 text-sm lg:text-xl rounded-2xl milonga-regular'>
                   <p>Quick View</p>
                 </div>
                 </div>

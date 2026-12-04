@@ -68,7 +68,7 @@ export default function Lace(){
         <main className="mt-33">
             <div className="flex flex-row w-full justify-around milonga-regular gap-x-66 lg:gap-x-96 text-center mb-10 items-center border-b border-b-amber-500">
                 <p>LACE</p>
-                <p>SHOP ALL</p>
+                <p>SHOP  ALL</p>
             </div>
             <div className="flex flex-col items-center gap-y-5 lg:flex-row gap-x-5 p-4  ">
                 {lace.map((item)=>(

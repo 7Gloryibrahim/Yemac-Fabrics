@@ -6,6 +6,8 @@ import Collections from "./collections";
 import Featured from "./popular";
 import Popular from "./popular";
 import Lace from "./lace";
+import Ankara from "./ankara";
+import SmoothScroll from "./smoothscroll";
 
 // export function meta({}: Route.MetaArgs) {
  
@@ -19,7 +21,9 @@ export default function Home() {
     <Collections/>
     <Popular/>
     <Lace/>
+    <Ankara/>
   <Welcome />
+  <SmoothScroll/>
 </main>
   )
 }
